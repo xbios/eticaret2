@@ -4,9 +4,9 @@
 
 ## Karar
 
-**Durum:** Önerildi, onay bekliyor.
+**Durum:** Kabul edildi (18 Aralık 2026, @Erol).
 
-**Öneri:** Yerli hazır e-ticaret paketiyle başlanır; özel geliştirmeye geçilmez. Paket, sözleşme imzalanmadan önce deneme hesabında ADR-001'e karşı sınanır.
+Yerli hazır e-ticaret paketiyle başlanır; özel geliştirmeye geçilmez. Paket, sözleşme imzalanmadan önce deneme hesabında ADR-001'e karşı sınanır.
 
 1. **En az iki yerli paket denenir.** Aday listesi ikas, Ticimax, IdeaSoft ve T-Soft'tur. Her biri aşağıdaki "Eleme kriterleri" ve "Puanlama" tablolarıyla değerlendirilir.
 2. **Eleme kriterini geçemeyen paket alınmaz.** Hiçbiri geçemezse bu ADR "Reddedildi" olur ve özel geliştirme yeni bir ADR ile yeniden açılır.
@@ -33,7 +33,7 @@ Bu ADR şu varsayımlarla yazıldı. Biri değişirse karar yeniden değerlendir
 
 | Seçenek | Artısı | Eksisi | Sonuç |
 | --- | --- | --- | --- |
-| **A. Yerli hazır paket** (ikas, Ticimax, IdeaSoft, T-Soft) | Sanal POS, kargo, e-fatura, pazaryeri entegrasyonları ve admin hazır; mevzuat değişikliklerini sağlayıcı izler; satış komisyonu yok | Yıllık ücret; özelleştirme ve veri taşıma sınırlı; rol, denetim kaydı ve yasal metin sürümü gibi ADR-001 maddeleri pakete göre değişir | **Önerilen** |
+| **A. Yerli hazır paket** (ikas, Ticimax, IdeaSoft, T-Soft) | Sanal POS, kargo, e-fatura, pazaryeri entegrasyonları ve admin hazır; mevzuat değişikliklerini sağlayıcı izler; satış komisyonu yok | Yıllık ücret; özelleştirme ve veri taşıma sınırlı; rol, denetim kaydı ve yasal metin sürümü gibi ADR-001 maddeleri pakete göre değişir | **Seçildi** |
 | **B. Shopify** | Olgun platform, geniş tema ve uygulama mağazası | Shopify Payments Türkiye'de yok; harici ödeme altyapısında pakete göre %0,2–2 ek işlem ücreti; e-fatura ve yasal gereklilikler ücretli uygulamalarla; ücretler dövizle | Elendi |
 | **C. Açık kaynak headless** (ör. Medusa) + mevcut React mağaza | TypeScript, ekibin bildiği yığın; kod ve veri bizde; admin hazır gelir | Türkiye entegrasyonları zayıf (iyzico için tek, az kullanılan topluluk eklentisi; PayTR yok); e-fatura, kargo, İYS sıfırdan; barındırma ve güvenlik bizde | Elendi |
 | **D. Tam özel geliştirme** (mevcut kodu genişletmek) | Tam kontrol; ADR-001'in her maddesi birebir uygulanır; lisans ücreti yok | MVP için 13 admin modülü, ödeme/kargo/fatura/İYS entegrasyonları, 2FA, denetim kaydı ve yasal metin sürümleme sıfırdan; mevzuat takibi ve güvenlik açıkları bizim sorumluluğumuz; yayın tarihi en geç olan seçenek | Elendi, A başarısız olursa yeniden açılır |
@@ -101,7 +101,7 @@ Aralık 2026 itibarıyla kaynaklardaki giriş paketi fiyatları yıllık yaklaş
 - **Özelleştirme sınırı.** Mobilyaya özgü akışlar (özel ölçü, montaj randevusu) pakette yoksa yan servis veya eklenti gerekir. Önlem: denemede bu akışlar da denenir.
 - **Mevcut prototip emeği kullanılmaz.** Önlem: akışlar ve testler paket yapılandırmasında kabul ölçütü olarak kullanılır. Yaklaşık 4.000 satır, ADR-001 kapsamının küçük bir kısmıdır; karar bu emeğe göre verilmez.
 
-**Kanbana etkisi (kabul edilirse)**
+**Kanbana etkisi**
 
 - KARTON-4 (uygulamaları ayırma), KARTON-5 (migration), KARTON-6 (veri modeli), KARTON-7 (admin yetki altyapısı) ve KARTON-8 (dış servis kuyruğu) kapanır; bunları paket karşılar.
 - Faz 2 ve Faz 3 işleri "geliştir" yerine "yapılandır ve doğrula" işlerine dönüşür.
