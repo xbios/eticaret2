@@ -31,5 +31,3 @@ ADR, kararı uygulayan değişiklikle **aynı PR'da** eklenir.
 
 | No | Başlık | Durum |
 | --- | --- | --- |
-| [0001](0001-eticaret-icerik-ve-admin-kapsami.md) | E-ticaret sitesi içerik ve admin kapsamı | Önerildi |
-| [0002](0002-hazir-paket-mi-ozel-gelistirme-mi.md) | Hazır paket mi, özel geliştirme mi? | Kabul edildi |
